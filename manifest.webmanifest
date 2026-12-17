@@ -1,0 +1,31 @@
+{
+ "id": "./",
+ "name": "נווט וודפייר",
+ "short_name": "וודפייר",
+ "description": "מדריך בישול לנינג׳ה וודפייר, שלב אחרי שלב",
+ "lang": "he",
+ "dir": "rtl",
+ "start_url": "./index.html",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#ffd5cd",
+ "theme_color": "#ffd5cd",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-maskable.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
